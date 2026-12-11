@@ -1,0 +1,17 @@
+.build/
+.swiftpm/
+Models/
+dist/
+.DS_Store
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
