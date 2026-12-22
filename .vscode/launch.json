@@ -1,0 +1,44 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Oqryn}",
+            "name": "Debug Oqryn",
+            "target": "Oqryn",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Oqryn"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Oqryn}",
+            "name": "Release Oqryn",
+            "target": "Oqryn",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Oqryn"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Oqryn}",
+            "name": "Debug OqrynEngine",
+            "target": "OqrynEngine",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug OqrynEngine"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Oqryn}",
+            "name": "Release OqrynEngine",
+            "target": "OqrynEngine",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release OqrynEngine"
+        }
+    ]
+}
